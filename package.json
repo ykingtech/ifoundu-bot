@@ -1,0 +1,17 @@
+{
+  "name": "ifoundu-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp Bot Server for IFoundU App",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^6.7.0",
+    "body-parser": "^1.20.2",
+    "express": "^4.19.2",
+    "pino": "^8.20.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
